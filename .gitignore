@@ -1,0 +1,10 @@
+data/raw/
+artifacts/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.duckdb
+*.duckdb.wal
+.vscode/

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "chargebacks.csv",
+    "source": "https://ckandev.indiadataportal.com/dataset/150fe363-f61f-41f2-9215-15f61358f427/resource/caa457ec-9ce3-4158-914a-1b81a0723912/download/crossproduct-bankwise-chargeback-statistics-upi-imps-rupay-aeps-nfs.csv",
+    "bytes": 7746173
+  },
+  {
+    "file": "retail_payments.csv",
+    "source": "https://ckandev.indiadataportal.com/dataset/150fe363-f61f-41f2-9215-15f61358f427/resource/20c451d0-c212-4dbc-8c1d-36cc9528958c/download/retail-payment-systems-monthly-statistics.csv",
+    "bytes": 11973
+  }
+]
